@@ -1,8 +1,10 @@
-# code0
+## 10.28
 
-springboot toolbox
-
-my precious
+| class   | function    |usage |
+| ---- | ---- |---- |
+|com.birdRun543.code0.common.util.VideoHandleUtil   |       |handle video file  | 
+|   |saveFirstImage    |fetch the first image of the video | 
+|   |getVideoTime    |fetch the time length of the video | 
 
 ## 10.27
 
